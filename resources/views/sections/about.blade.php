@@ -169,6 +169,24 @@
             <span>Java</span>
           </div>
         </div>
+        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="700">
+          <div class="tech-card">
+            <i class="devicon-django-plain "></i>
+            <span>Django</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="750">
+          <div class="tech-card">
+            <i class="devicon-postgresql-plain colored"></i>
+            <span>Postgres</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2" data-aos="zoom-in" data-aos-delay="800">
+          <div class="tech-card">
+            <i class="devicon-fastapi-plain colored"></i>
+            <span>Fast API</span>
+          </div>
+        </div>
       </div>
     </div>
   </div>

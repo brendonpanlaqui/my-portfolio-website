@@ -81,6 +81,172 @@
                 </div>
 
                 <div class="tech-stack-badges" data-aos="fade-up" data-aos-delay="300">
+                  <span class="badge bg-dark text-light p-2 m-1">React Native</span>
+                  <span class="badge bg-dark text-light p-2 m-1">Expo</span>
+                  <span class="badge bg-dark text-light p-2 m-1">Django</span>
+                  <span class="badge bg-dark text-light p-2 m-1">Postgres</span>
+                  <span class="badge bg-dark text-light p-2 m-1">REST API</span>
+                  <span class="badge bg-dark text-light p-2 m-1">Django Rest Framework</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6" data-aos="fade-left">
+              <div class="portfolio-details-content d-flex flex-column h-100">
+
+                <div class="project-meta">
+                  <div class="badge-wrapper">
+                    <span class="project-badge">Full Stack Application</span>
+                  </div>
+                  <div class="date-client">
+                    <div class="meta-item">
+                      <i class="bi bi-moped"></i> <span>2026</span>
+                    </div>
+                    <div class="meta-item">
+                      <i class="bi bi-person-workspace"></i> <span>Thesis Project</span>
+                    </div>
+                  </div>
+                </div>
+
+                <h2 class="project-title">Fair (Tricycle Fare Assessment)</h2>
+
+                <div class="project-website">
+                  <i class="bi bi-github"></i>
+                  <a href="https://github.com/brendonpanlaqui" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+                </div>
+
+                <div class="project-overview">
+                  <p class="lead"></p>
+
+                  <div class="accordion project-accordion" id="portfolio-details-projectAccordion">
+
+                    <div class="accordion-item" data-aos="fade-up">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#portfolio-details-collapse-1">
+                          <i class="bi bi-clipboard-data me-2"></i> System Overview
+                        </button>
+                      </h2>
+                      <div id="portfolio-details-collapse-1" class="accordion-collapse collapse show">
+                        <div class="accordion-body">
+                          <p>HorasKo is a web-based application that allows users to log daily work hours, view time records by cutoff periods, and manage their work history through a clean and responsive interface.</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="100">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#portfolio-details-collapse-2">
+                          <i class="bi bi-exclamation-diamond me-2"></i> Technical Challenge
+                        </button>
+                      </h2>
+                      <div id="portfolio-details-collapse-2" class="accordion-collapse collapse">
+                        <div class="accordion-body">
+                          <p>Tracking work hours manually often leads to inconsistencies and poor record keeping. The main challenge was designing a web application that provides accurate time logging, efficient data retrieval, and a smooth user experience while maintaining secure API communication.</p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="accordion-item" data-aos="fade-up" data-aos-delay="200">
+                      <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#portfolio-details-collapse-3">
+                          <i class="bi bi-cpu me-2"></i> The Solution
+                        </button>
+                      </h2>
+                      <div id="portfolio-details-collapse-3" class="accordion-collapse collapse">
+                        <div class="accordion-body">
+                          <p>Fair is an ordinance-compliant tricycle and fare-calculation platform that helps commuters in Angeles City calculate accurate tricycle fares. The frontend is built with React Native and communicates with a Django REST API for authentication, backend data management, and the administrative web dashboard.</p>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+
+                <div class="project-features" data-aos="fade-up" data-aos-delay="300">
+                  <h3><i class="bi bi-stars"></i> Key Features</h3>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <ul class="feature-list">
+                        <li><i class="bi bi-check2-circle"></i> Web-based work hour logging</li>
+                        <li><i class="bi bi-check2-circle"></i> Cutoff period summaries</li>
+                        <li><i class="bi bi-check2-circle"></i> Search and filtering of logs</li>
+                      </ul>
+                    </div>
+                    <div class="col-md-6">
+                      <ul class="feature-list">
+                        <li><i class="bi bi-check2-circle"></i> Secure authentication system</li>
+                        <li><i class="bi bi-check2-circle"></i> RESTful API integration</li>
+                        <li><i class="bi bi-check2-circle"></i> Responsive dashboard UI</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cta-buttons mt-auto d-flex gap-3" data-aos="fade-up" data-aos-delay="400">
+                  <a href="https://github.com/brendonpanlaqui/work-hours-tracker" target="_blank" class="btn-view-repo">
+                    <i class="bi bi-github"></i> View Repository
+                  </a>
+                  <button onclick="document.querySelector('.parent-project-swiper').swiper.slideNext()" class="btn-next-project">
+                    Next Project <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="row gy-4">
+
+            <div class="col-lg-6" data-aos="fade-right">
+              <div class="portfolio-details-media">
+                <div class="main-image">
+                  <div class="portfolio-details-slider swiper init-swiper" data-aos="zoom-in">
+                    <script type="application/json" class="swiper-config">
+                      {
+                        "loop": true,
+                        "speed": 1000,
+                        "autoplay": { "delay": 6000 },
+                        "slidesPerView": 1,
+                        "navigation": {
+                          "nextEl": ".swiper-button-next",
+                          "prevEl": ".swiper-button-prev"
+                        }
+                      }
+                    </script>
+
+                    <div class="swiper-wrapper">
+                      <div class="swiper-slide">
+                        <img src="assets/img/projects/horasko/login-horasko.png" alt="Login Page" class="img-fluid">
+                      </div>
+                      <div class="swiper-slide">
+                        <img src="assets/img/projects/horasko/register-horasko.png" alt="Register Page" class="img-fluid">
+                      </div>
+                      <div class="swiper-slide">
+                        <img src="assets/img/projects/horasko/forgot-horasko.png" alt="Forgot Password Page" class="img-fluid">
+                      </div>
+                      <div class="swiper-slide">
+                        <img src="assets/img/projects/horasko/settings-horasko.png" alt="Settings Page" class="img-fluid">
+                      </div>
+                    </div>
+
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                  </div>
+                </div>
+
+                <div class="thumbnail-grid" data-aos="fade-up" data-aos-delay="200">
+                  <div class="row g-2 mt-3">
+                    <div class="col-3"><img src="assets/img/projects/horasko/dashboard-horasko.png" alt="Dashboard Page" class="img-fluid glightbox"></div>
+                    <div class="col-3"><img src="assets/img/projects/horasko/logs-horasko.png" alt="My Logs Page" class="img-fluid glightbox"></div>
+                    <div class="col-3"><img src="assets/img/projects/horasko/cutoff-horasko.png" alt="Cutoff Page" class="img-fluid glightbox"></div>
+                    <div class="col-3"><img src="assets/img/projects/horasko/profile-horasko.png" alt="Profile Page" class="img-fluid glightbox"></div>
+                  </div>
+                </div>
+
+                <div class="tech-stack-badges" data-aos="fade-up" data-aos-delay="300">
                   <span class="badge bg-dark text-light p-2 m-1">React.js</span>
                   <span class="badge bg-dark text-light p-2 m-1">Vite</span>
                   <span class="badge bg-dark text-light p-2 m-1">Laravel 11</span>
@@ -185,9 +351,9 @@
                 </div>
 
                 <div class="cta-buttons mt-auto d-flex gap-3" data-aos="fade-up" data-aos-delay="400">
-                  <a href="https://github.com/brendonpanlaqui/work-hours-tracker" target="_blank" class="btn-view-repo">
-                    <i class="bi bi-github"></i> View Repository
-                  </a>
+                  <button onclick="document.querySelector('.parent-project-swiper').swiper.slidePrev()" class="btn-next-project">
+                    <i class="bi bi-arrow-left"></i> Previous Project
+                  </button>
                   <button onclick="document.querySelector('.parent-project-swiper').swiper.slideNext()" class="btn-next-project">
                     Next Project <i class="bi bi-arrow-right"></i>
                   </button>
